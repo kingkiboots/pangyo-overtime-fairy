@@ -1,0 +1,145 @@
+/*
+SPACING SYSTEM (px)
+2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+
+FONT SIZE SYSTEM (px)
+10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
+*/
+
+/* 
+BACKGROUND COLOR: #212529
+MAIN COLOR: #faa2c1
+GREY COLOR: #f8f9fa
+SECONDARY COLOR: #ffd93d
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ------------------------ */
+/* GENERAL STYLES */
+/* ------------------------ */
+
+body {
+  font-family: "M PLUS Rounded 1c", "Nanum Gothic", sans-serif;
+  color: #f8f9fa;
+  background-color: #212529;
+}
+
+header,
+section {
+  margin-bottom: 64px;
+}
+
+.container {
+  width: 960px;
+  margin: 0 auto;
+}
+
+.grid-3-cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 24px;
+}
+
+h1 {
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+img {
+  border-radius: 12px;
+}
+
+/* ------------------------ */
+/* COMPONENT STYLES */
+/* ------------------------ */
+
+/* HEADER */
+header {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  margin-top: 64px;
+  grid-gap: 24px;
+}
+
+.header-text-box {
+  align-self: center;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 64px;
+  color: #faa2c1;
+}
+
+.header-text-box p {
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+/* OVERTIME FAIRY */
+h2 {
+  text-transform: uppercase;
+  font-size: 32px;
+  font-weight: 500;
+  color: #ffd93d;
+  margin-bottom: 48px;
+}
+
+.overtimefairy-icon {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 24px;
+  stroke: #ffd93d;
+}
+
+.overtimefairy-text {
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.overtimefairy-text::first-letter {
+  font-size: 36px;
+}
+
+/* THANKYOU */
+.thankyou-section {
+  background-color: #faa2c1;
+  color: #212529;
+  border-radius: 24px;
+  padding: 32px;
+}
+
+.thankyou-text-box {
+  grid-column: 2 / -1;
+}
+
+.thankyou-section h2 {
+  color: #212529;
+  font-weight: 700;
+}
+
+.thankyou-text {
+  font-style: italic;
+  font-size: 20px;
+  color: #343a40;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.thankyou-author {
+  font-size: 16px;
+  color: #495057;
+  text-align: right;
+}
+
+.thankyou-author::before {
+  content: "- ";
+}
